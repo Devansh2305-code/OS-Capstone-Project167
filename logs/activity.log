@@ -101,3 +101,6 @@
 2026-11-29 12:51:16,265 | INFO | Disk scheduling C-LOOK head=53
 2026-11-29 12:51:16,360 | INFO | Full analysis completed; outputs in /home/claude/os_capstone/output
 2026-11-29 12:51:16,382 | INFO | System info collected via Bash
+2026-11-30 11:41:02,950 | INFO | Application started
+2026-11-30 11:41:14,284 | INFO | Loaded dataset processes.json
+2026-11-30 11:41:22,716 | INFO | CPU scheduling: FCFS on 5 processes
